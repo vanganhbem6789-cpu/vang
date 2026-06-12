@@ -1,0 +1,32 @@
+Multi-chain Wallet Monitor
+2026-06-01 11:21 UTC
+
+Solana Foundation Delegation on solana
+Type: Native balance change
+Direction: OUT
+Asset: 0.000006 SOL
+Counterparty: 4v2tTf...jqjV
+
+https://solscan.io/tx/3UFQLF4wNtfDyRMqf2MhKfEFjGn4uGjW9GHjx5Jcnhm4V4tGZAyGYCwq5UbZ8rgQSrroPhtpPFiionaajcdNp44E
+
+Multi-chain Wallet Monitor
+2026-06-01 11:21 UTC
+
+Solana Foundation Delegation on solana
+Type: Native balance change
+Direction: OUT
+Asset: 0.000006 SOL
+Counterparty: 58MDdA...fn5s
+
+https://solscan.io/tx/3RZLb1ELfDkjBeVyZMmuq7EgZEn5ECWewmPr3n2K8qpTSLoTucpm7qYcdiWopfUTuEPbQ3JbLhyXMUpk7Fmxh12T
+
+Multi-chain Wallet Monitor
+2026-06-01 11:21 UTC
+
+Solana Foundation Delegation on solana
+Type: Native balance change
+Direction: OUT
+Asset: 0.000006 SOL
+Counterparty: 4zRa9d...dkBa
+
+https://solscan.io/tx/47Gd77n98mmEuUC4UARhXfiaJdYuxNodMEkLcAvsvRipdxjAbSqGhqiiEvGsrdQze9w8SViYTVRHKWS2CG3rsEyk

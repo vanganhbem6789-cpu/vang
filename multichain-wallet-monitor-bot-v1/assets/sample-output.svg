@@ -1,0 +1,21 @@
+<svg width="1200" height="720" viewBox="0 0 1200 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="720" fill="#0A0F1F"/>
+  <rect x="40" y="40" width="1120" height="640" rx="24" fill="#121A2C"/>
+  <rect x="40" y="40" width="1120" height="72" rx="24" fill="#0F1627"/>
+  <circle cx="84" cy="76" r="8" fill="#FF5F57"/>
+  <circle cx="112" cy="76" r="8" fill="#FEBC2E"/>
+  <circle cx="140" cy="76" r="8" fill="#28C840"/>
+  <text x="176" y="84" fill="#E8EEF9" font-family="Consolas, Menlo, monospace" font-size="28">Multi-chain Wallet Monitor Bot</text>
+
+  <text x="78" y="164" fill="#DDE7FA" font-family="Consolas, Menlo, monospace" font-size="28">Multi-chain Wallet Monitor</text>
+  <text x="78" y="202" fill="#8EA3CC" font-family="Consolas, Menlo, monospace" font-size="22">2026-06-01 11:21 UTC</text>
+
+  <rect x="78" y="246" width="300" height="58" rx="14" fill="#1B2842"/>
+  <text x="100" y="283" fill="#7FE7B4" font-family="Consolas, Menlo, monospace" font-size="18">Solana Foundation Delegation</text>
+
+  <text x="78" y="360" fill="#F8FAFC" font-family="Consolas, Menlo, monospace" font-size="28">Type: Native balance change</text>
+  <text x="78" y="412" fill="#F8FAFC" font-family="Consolas, Menlo, monospace" font-size="28">Direction: OUT</text>
+  <text x="78" y="464" fill="#F8FAFC" font-family="Consolas, Menlo, monospace" font-size="28">Asset: 0.000006 SOL</text>
+  <text x="78" y="516" fill="#F8FAFC" font-family="Consolas, Menlo, monospace" font-size="28">Counterparty: 4v2tTf...jqjV</text>
+  <text x="78" y="644" fill="#67E8F9" font-family="Consolas, Menlo, monospace" font-size="16">https://solscan.io/tx/3UFQLF4wNtfDyRMqf2MhKfEFjGn4uGjW9GHjx5Jcnhm4V4tGZAyGYCwq5UbZ8rgQSrroPhtpPFiionaajcdNp44E</text>
+</svg>
